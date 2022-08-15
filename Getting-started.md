@@ -19,7 +19,6 @@ We can use Arduino Uno to program ESP8266-01. (for me it was a good decision not
 Connect ESP8266-01 and Arduino Uno as shown in the picture above. Connect the Arduino board to the PC using a USB cable.Open the Arduino IDE (in my case I used PlatformIO with Visual Studio Code), go to Tools, select your ESP8266-01 board and the correct port that the Arduino board is connected to. More info on programming ESP8266-01 with Arduino Uno <a href="https://create.arduino.cc/projecthub/harshmangukiya/how-to-program-esp8266-with-arduino-uno-efb05f" target="_top">here</a>.If you use PlatformIO just download code from this repo, if not this is  <a href="https://github.com/medical-engineer0207/CBS/tree/main/CodeArduinoIDE/CLIMATE_SENS_BOX" target="_top"> code </a>for ArduinoIDE. Upload your code to the ESP8266-01 board, if it's ok, press the S1 button on the schematic to reset. You can then disconnect the USB cable from the Arduino Uno, disconnect the ESP module and connect it to our sensors and power board inside the electrical box.
 </p>
 <h2 align="center"> Final device assembly </h2>
-
 <p align="center">
   <img width="550" height="400" src="https://github.com/medical-engineer0207/CBS/blob/main/Images/cbs_open_n.jpg">
   <img width="550" height="400" src="https://github.com/medical-engineer0207/CBS/blob/main/Images/cbs_open.jpg">
