@@ -20,10 +20,10 @@ Connect ESP8266-01 and Arduino Uno as shown in the picture above. Connect the Ar
 </p>
 <h2 align="center"> Final device assembly </h2>
 <p align="left">
-    <img width="550" height="400" src="https://github.com/medical-engineer0207/CBS/blob/main/Images/cbs_open_n.jpg">
+    <img width="350" height="200" src="https://github.com/medical-engineer0207/CBS/blob/main/Images/cbs_open_n.jpg">
 </p>
 <p align="right">
-    <img width="550" height="400" src="https://github.com/medical-engineer0207/CBS/blob/main/Images/cbs_open.jpg">
+    <img width="350" height="200" src="https://github.com/medical-engineer0207/CBS/blob/main/Images/cbs_open.jpg">
 </p>
 <p align="center">
   <img width="1100" height="800" src="https://github.com/medical-engineer0207/CBS/blob/main/Images/cbs_open_n1.jpg">
